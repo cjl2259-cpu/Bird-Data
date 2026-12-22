@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <title>My example of embedding Python viz</title>
 </head>
-<body>
+<This research aims to find where the hot spots of bird collisions, deaths, from crashing into reflective windows are in New York City>
 <h1>Sample Title</h1>
 <p>This is a sample paragraph introducing the visualizations.</p>
 <h2>Pygal Chart</h2>
