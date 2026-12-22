@@ -2,7 +2,7 @@
 <html>
 <head>
 <meta charset="UTF-8">
-<title>My example of embedding Python viz</title>
+<title>My example of embedding Python viz</Bird Collisions>
 </head>
 <This research aims to find where the hot spots of bird collisions, deaths, from crashing into reflective windows are in New York City>
 <h1>Sample Title</h1>
