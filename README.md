@@ -8,14 +8,8 @@ Hot Spot of Bird Collisions in NYC
 </head>
 <body>
 
-<h1>Sample Title</h1>
+<h1>Bird Data</h1>
 <p>This is a sample paragraph introducing the visualizations.</p>
-
-<h2>Pygal Chart</h2>
-<iframe src="pygalEX.htm" width="100%" height="500px" style="border:none;"></iframe>
-
-<h2>GeoViews Map</h2>
-<iframe src="GeoviewsExample.html" width="100%" height="600px" style="border:none;"></iframe>
 
 </body>
 </html>
